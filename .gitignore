@@ -1,0 +1,9 @@
+# Maven's build output. It's rebuilt from the source every time.
+target/
+
+# Editor and operating-system clutter
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
